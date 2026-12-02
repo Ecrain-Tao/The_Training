@@ -14,3 +14,5 @@ Stockage local sur l’appareil, sans compte ni synchronisation. Exporter régul
 
 ## Développement
 HTML, CSS et JavaScript sans dépendances. Servir le dossier avec `python3 -m http.server 8000` pour les tests locaux. Aucun build nécessaire.
+
+Version 0.3 : courbe de charge interactive.
